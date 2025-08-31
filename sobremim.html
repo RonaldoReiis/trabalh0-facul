@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esse sou Eu</title>
+</head>
+<body>
+    <style>
+        header{
+            background-color: rgb(241, 185, 63);
+            height: 110px;
+            width: auto;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid #333;
+            font-size: 70px;
+        }
+        ul{
+            list-style: none;
+            background-color: #a8a5a5;
+            display: flex;
+            padding: 15px;
+            justify-content: center;
+        }
+        li{
+            padding: 20px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        
+        }
+        body{
+            background-color: #f8f29b;
+        }
+        a{
+            text-decoration: none;
+            color: black;
+        }
+                a{
+            transition: 0.3s;
+        }
+        a:hover, a:focus{
+            color: rgb(74, 230, 81);
+        }
+    </style>
+    <header><h1><center>Ronaldo Fernando dos Reis</center></h1></header>
+    <ul>
+        <li><a href="index.html"> Inicio</a></li>
+        <li><a href="sobremim.html"> Sobre Mim</a></li>
+        <li><a href="formacaoeducacional.html"> Formacao Educacional</a></li>
+        <li><a href="portifolio.html"> Portifolio</a></li>
+    </ul>
+    <p>Olá, meu nome é Ronaldo Fernando dos Reis, tenho 30 anos e atuamente sou estudante de Engenharia de SoftWare
+        gosto muito de jogar League of Legends, PUBG e COD (Call of Duty),
+        atuamento trabalho como mecanico montador e amo oque eu faço, mas estou querendo aprender uma nova profissao.
+    </p>
+     <script>
+        function typeWriter(elemento) {
+            const textoArray = elemento.innerHTML.split('');
+            elemento.innerHTML = '';
+            textoArray.forEach((letra,i) => {
+                setTimeout(function(){
+                    elemento.innerHTML += letra;
+                },75 * i)
+            });
+        }
+        const titulo = document.querySelector('p');
+        typeWriter(titulo);
+    </script>
+
+</div>
+</body>
+</html>
